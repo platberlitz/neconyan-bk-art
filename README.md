@@ -2,20 +2,20 @@
 
 Downloadable art for Boxes & Kitties, the tabletop mode in [Neconyan](https://github.com/platberlitz/Neconyan). I keep it out of the main repo so a fresh install stays small: Neconyan ships 19 core images and fetches the rest from here when you ask for them.
 
-Art version 1.0.0 has 268 assets. Every one was drawn to the same house style sheet (it's in `style/`), and I went through all 268 before tagging this release.
+Art version 1.0.1 has 268 assets. Every one was drawn to the same house style sheet (it's in `style/`), and I went through all 268 before tagging 1.0.0. 1.0.1 adds the two phone key-art pieces that 1.0.0 was missing; nothing else changed.
 
 ## What's in it
 
-The images live as zip archives on the [v1.0.0 release](https://github.com/platberlitz/neconyan-bk-art/releases/tag/v1.0.0), one per chapter. Git only holds the metadata, so cloning the repo won't drag 23 MB of WebPs along with it.
+The images live as zip archives on the [v1.0.1 release](https://github.com/platberlitz/neconyan-bk-art/releases/tag/v1.0.1), one per chapter. Git only holds the metadata, so cloning the repo won't drag 24 MB of WebPs along with it.
 
 | Chapter | Archive | Files |
 | --- | --- | --- |
-| GM expressions | `bk-art-gm-v1.0.0.zip` | 28 |
-| Covers and key art | `bk-art-covers-v1.0.0.zip` | 43 |
-| One per genre (16 of them) | `bk-art-genre-<id>-v1.0.0.zip` | 13 each |
+| GM expressions | `bk-art-gm-v1.0.1.zip` | 28 |
+| Covers and key art | `bk-art-covers-v1.0.1.zip` | 45 |
+| One per genre (16 of them) | `bk-art-genre-<id>-v1.0.1.zip` | 13 each |
 
 - **GM expressions**: 24 expressions and 4 combat poses for Beau and Bella at 512x768, including full-size versions of the 8 expressions Neconyan bundles at 384x576.
-- **Covers and key art**: 12 genre covers with 720x1280 phone versions, 12 pieces of emblem art (4 of them key art, 2 with phone versions) and 8 ending plates.
+- **Covers and key art**: 12 genre covers with 720x1280 phone versions, 12 pieces of emblem art (4 of them key art, all 4 with phone versions) and 8 ending plates.
 - **Genre chapters**: backgrounds, archetype sprites, companion portraits and a boss for each genre. Eight of them also carry a 1280x720 copy of the genre's core background, which Neconyan bundles at 960x540, so installing the chapter sharpens it.
 
 Each archive is flat: plain `name.webp` files, no folders, nothing outside what `manifest.json` lists for it.
@@ -34,15 +34,19 @@ Provenance is kept short on purpose: the model, the stage, a hash of the prompt 
 The installer in Neconyan is what I'm building next. It'll read `manifest.json`, download a chapter over HTTPS from this release, check the archive's size and sha256 before opening it, then check every file again on the way out, refusing any name the manifest doesn't list. Until then, or if you'd like to check a download by hand:
 
 ```bash
-gh release download v1.0.0 -R platberlitz/neconyan-bk-art
+gh release download v1.0.1 -R platberlitz/neconyan-bk-art
 sha256sum -c SHA256SUMS.txt
 ```
 
 The archives are built deterministically (sorted entries, stored rather than compressed, fixed timestamps), so rebuilding them from the same images gives the same checksums.
 
-## Known gaps
+## What changed in 1.0.1
 
-Two key-art pieces, `keyart-table` and `keyart-tray`, have no phone version yet. Both show two figures side by side, and every 9:16 crop I tried cut through a face. They need recomposing rather than cropping, so for now phones get the landscape art cropped to fit. I'd rather ship that than a crop that beheads Bella.
+`keyart-table` and `keyart-tray` now have 720x1280 phone versions in the covers archive. In 1.0.0 they had none: both show Beau and Bella side by side, and every 9:16 crop I tried cut through a face, so phones got the landscape art cropped to fit. This time I recomposed both as new portrait scenes instead of cropping, and checked that the focus point and safe box hold on three phone sizes.
+
+The other 17 archives hold exactly the same images as 1.0.0, byte for byte. Only the names changed to match the new version. If you already have 1.0.0, the covers archive is the only one worth downloading again.
+
+## Known gaps
 
 The smaller srcset sizes in the plan (960 wide backgrounds, 384 wide sprites, 256 wide medallions) aren't in the archives. I left them out to keep the download small, and a browser can scale the full-size images down on its own.
 

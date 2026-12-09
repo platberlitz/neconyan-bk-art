@@ -1,9 +1,9 @@
 {
   "schema": "bk.art-manifest/1",
-  "artVersion": "1.0.0",
+  "artVersion": "1.0.1",
   "repository": "platberlitz/neconyan-bk-art",
-  "releaseTag": "v1.0.0",
-  "baseUrl": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.0",
+  "releaseTag": "v1.0.1",
+  "baseUrl": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.1",
   "catalogue": {
     "schema": "bk.art-catalogue/1",
     "version": 1,
@@ -16,8 +16,8 @@
     "coreOnlyAssets": 3,
     "chapters": 18,
     "chapterAssets": 265,
-    "chapterFiles": 279,
-    "phonePortraitRenditions": 14,
+    "chapterFiles": 281,
+    "phonePortraitRenditions": 16,
     "byKind": {
       "archetype-sprite": 64,
       "background": 96,
@@ -205,8 +205,8 @@
     {
       "id": "gm",
       "title": "GM expressions",
-      "archive": "bk-art-gm-v1.0.0.zip",
-      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.0/bk-art-gm-v1.0.0.zip",
+      "archive": "bk-art-gm-v1.0.1.zip",
+      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.1/bk-art-gm-v1.0.1.zip",
       "format": "zip",
       "bytes": 1114520,
       "sha256": "251fa0eea8a146ffd03be18d320524b83202415a4e59e09eee461ac80f0b62fd",
@@ -470,8 +470,8 @@
     {
       "id": "genre-high-fantasy",
       "title": "High fantasy",
-      "archive": "bk-art-genre-high-fantasy-v1.0.0.zip",
-      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.0/bk-art-genre-high-fantasy-v1.0.0.zip",
+      "archive": "bk-art-genre-high-fantasy-v1.0.1.zip",
+      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.1/bk-art-genre-high-fantasy-v1.0.1.zip",
       "format": "zip",
       "bytes": 1412260,
       "sha256": "04a944b082b52ca07fa73dc2767f35650b61e7d1432885070dce65b6157a923d",
@@ -600,8 +600,8 @@
     {
       "id": "genre-dark-fantasy",
       "title": "Dark fantasy",
-      "archive": "bk-art-genre-dark-fantasy-v1.0.0.zip",
-      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.0/bk-art-genre-dark-fantasy-v1.0.0.zip",
+      "archive": "bk-art-genre-dark-fantasy-v1.0.1.zip",
+      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.1/bk-art-genre-dark-fantasy-v1.0.1.zip",
       "format": "zip",
       "bytes": 951786,
       "sha256": "7616033d5699d1b4f175cf4a60db2a2208dcbece7c338ceea1a676d4ab0d9957",
@@ -730,8 +730,8 @@
     {
       "id": "genre-cosmic-horror",
       "title": "Cosmic horror",
-      "archive": "bk-art-genre-cosmic-horror-v1.0.0.zip",
-      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.0/bk-art-genre-cosmic-horror-v1.0.0.zip",
+      "archive": "bk-art-genre-cosmic-horror-v1.0.1.zip",
+      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.1/bk-art-genre-cosmic-horror-v1.0.1.zip",
       "format": "zip",
       "bytes": 870238,
       "sha256": "6c8e005c375e49c1f30bd39a54c61f65b6758ed5160cf6948932b2ddada08a68",
@@ -860,8 +860,8 @@
     {
       "id": "genre-gothic-horror",
       "title": "Gothic horror",
-      "archive": "bk-art-genre-gothic-horror-v1.0.0.zip",
-      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.0/bk-art-genre-gothic-horror-v1.0.0.zip",
+      "archive": "bk-art-genre-gothic-horror-v1.0.1.zip",
+      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.1/bk-art-genre-gothic-horror-v1.0.1.zip",
       "format": "zip",
       "bytes": 1127800,
       "sha256": "53b9baf6d1cb3a386277769eb365fd56263b17dd7a998c31592f27f26f019227",
@@ -990,8 +990,8 @@
     {
       "id": "genre-cyberpunk",
       "title": "Cyberpunk",
-      "archive": "bk-art-genre-cyberpunk-v1.0.0.zip",
-      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.0/bk-art-genre-cyberpunk-v1.0.0.zip",
+      "archive": "bk-art-genre-cyberpunk-v1.0.1.zip",
+      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.1/bk-art-genre-cyberpunk-v1.0.1.zip",
       "format": "zip",
       "bytes": 1216788,
       "sha256": "39468bb0ff40fa9128e0915515215256c4e0157dfef4f03f70d7d2114ae65fcd",
@@ -1120,8 +1120,8 @@
     {
       "id": "genre-space-opera",
       "title": "Space opera",
-      "archive": "bk-art-genre-space-opera-v1.0.0.zip",
-      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.0/bk-art-genre-space-opera-v1.0.0.zip",
+      "archive": "bk-art-genre-space-opera-v1.0.1.zip",
+      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.1/bk-art-genre-space-opera-v1.0.1.zip",
       "format": "zip",
       "bytes": 1146496,
       "sha256": "900d77f77c080863f3cf89295bea5e8d33b12d9aac02fd4b7988a309a96ac7e5",
@@ -1250,8 +1250,8 @@
     {
       "id": "genre-post-apocalypse",
       "title": "Post-apocalypse",
-      "archive": "bk-art-genre-post-apocalypse-v1.0.0.zip",
-      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.0/bk-art-genre-post-apocalypse-v1.0.0.zip",
+      "archive": "bk-art-genre-post-apocalypse-v1.0.1.zip",
+      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.1/bk-art-genre-post-apocalypse-v1.0.1.zip",
       "format": "zip",
       "bytes": 1163318,
       "sha256": "3f7bdd90e672bae82d47ffbb44e5be0667769e19337a9221021eebe67f2d67af",
@@ -1380,8 +1380,8 @@
     {
       "id": "genre-noir-detective",
       "title": "Noir detective",
-      "archive": "bk-art-genre-noir-detective-v1.0.0.zip",
-      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.0/bk-art-genre-noir-detective-v1.0.0.zip",
+      "archive": "bk-art-genre-noir-detective-v1.0.1.zip",
+      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.1/bk-art-genre-noir-detective-v1.0.1.zip",
       "format": "zip",
       "bytes": 958462,
       "sha256": "a888cd4be0f2ee3c7a4db2e6bb0e0615fcf724a692a1672ddbe2c9f88063652d",
@@ -1510,8 +1510,8 @@
     {
       "id": "genre-weird-west",
       "title": "Weird West",
-      "archive": "bk-art-genre-weird-west-v1.0.0.zip",
-      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.0/bk-art-genre-weird-west-v1.0.0.zip",
+      "archive": "bk-art-genre-weird-west-v1.0.1.zip",
+      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.1/bk-art-genre-weird-west-v1.0.1.zip",
       "format": "zip",
       "bytes": 1133472,
       "sha256": "fff1e2ad7b5295861a0fe92b678fb227d4b21f619e0b4d08c9900cf853254599",
@@ -1640,8 +1640,8 @@
     {
       "id": "genre-pirate-seas",
       "title": "Pirate seas",
-      "archive": "bk-art-genre-pirate-seas-v1.0.0.zip",
-      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.0/bk-art-genre-pirate-seas-v1.0.0.zip",
+      "archive": "bk-art-genre-pirate-seas-v1.0.1.zip",
+      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.1/bk-art-genre-pirate-seas-v1.0.1.zip",
       "format": "zip",
       "bytes": 1279862,
       "sha256": "b8c78538d13680826b3f8779cb2dec392e756270022795d3861745f7326951c0",
@@ -1770,8 +1770,8 @@
     {
       "id": "genre-steampunk",
       "title": "Steampunk",
-      "archive": "bk-art-genre-steampunk-v1.0.0.zip",
-      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.0/bk-art-genre-steampunk-v1.0.0.zip",
+      "archive": "bk-art-genre-steampunk-v1.0.1.zip",
+      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.1/bk-art-genre-steampunk-v1.0.1.zip",
       "format": "zip",
       "bytes": 1370826,
       "sha256": "694d28cc7d8e9b8cfc315e5de563c754fb8fd6566798c36378c6c9760f727e0c",
@@ -1900,8 +1900,8 @@
     {
       "id": "genre-urban-fantasy",
       "title": "Urban fantasy",
-      "archive": "bk-art-genre-urban-fantasy-v1.0.0.zip",
-      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.0/bk-art-genre-urban-fantasy-v1.0.0.zip",
+      "archive": "bk-art-genre-urban-fantasy-v1.0.1.zip",
+      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.1/bk-art-genre-urban-fantasy-v1.0.1.zip",
       "format": "zip",
       "bytes": 1055724,
       "sha256": "82e2dd92e8901fdbc2af99689f499913498e409cff7d2324e3de3992adad1703",
@@ -2030,8 +2030,8 @@
     {
       "id": "genre-wuxia",
       "title": "Wuxia",
-      "archive": "bk-art-genre-wuxia-v1.0.0.zip",
-      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.0/bk-art-genre-wuxia-v1.0.0.zip",
+      "archive": "bk-art-genre-wuxia-v1.0.1.zip",
+      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.1/bk-art-genre-wuxia-v1.0.1.zip",
       "format": "zip",
       "bytes": 1376194,
       "sha256": "dc8bcbb88823b0adc47b5fbc7c1b9986cdfc8eae991399dd3a0db2f50bcc0fa0",
@@ -2160,8 +2160,8 @@
     {
       "id": "genre-survival-wilderness",
       "title": "Survival wilderness",
-      "archive": "bk-art-genre-survival-wilderness-v1.0.0.zip",
-      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.0/bk-art-genre-survival-wilderness-v1.0.0.zip",
+      "archive": "bk-art-genre-survival-wilderness-v1.0.1.zip",
+      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.1/bk-art-genre-survival-wilderness-v1.0.1.zip",
       "format": "zip",
       "bytes": 1274860,
       "sha256": "07d57e3d5700f914c14de305eea505f54c0c81361a63e02b155961eb57dbcf7b",
@@ -2290,8 +2290,8 @@
     {
       "id": "genre-heist-caper",
       "title": "Heist caper",
-      "archive": "bk-art-genre-heist-caper-v1.0.0.zip",
-      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.0/bk-art-genre-heist-caper-v1.0.0.zip",
+      "archive": "bk-art-genre-heist-caper-v1.0.1.zip",
+      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.1/bk-art-genre-heist-caper-v1.0.1.zip",
       "format": "zip",
       "bytes": 979296,
       "sha256": "c9e939e1acde012b35bce64d1eb546f8b4d167416405c270a373e92444d699ca",
@@ -2420,8 +2420,8 @@
     {
       "id": "genre-cosy-mystery",
       "title": "Cosy mystery",
-      "archive": "bk-art-genre-cosy-mystery-v1.0.0.zip",
-      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.0/bk-art-genre-cosy-mystery-v1.0.0.zip",
+      "archive": "bk-art-genre-cosy-mystery-v1.0.1.zip",
+      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.1/bk-art-genre-cosy-mystery-v1.0.1.zip",
       "format": "zip",
       "bytes": 1357974,
       "sha256": "8db9554dfc476a667451614c70770a33085f3e81cc9002d2e03a48da2bef9e49",
@@ -2550,13 +2550,13 @@
     {
       "id": "covers",
       "title": "Covers and key art",
-      "archive": "bk-art-covers-v1.0.0.zip",
-      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.0/bk-art-covers-v1.0.0.zip",
+      "archive": "bk-art-covers-v1.0.1.zip",
+      "url": "https://github.com/platberlitz/neconyan-bk-art/releases/download/v1.0.1/bk-art-covers-v1.0.1.zip",
       "format": "zip",
-      "bytes": 3613166,
-      "sha256": "ca6d9191275227d238f1640565d304a5f35bd7b952b25ec71bcbceb5c3bcba3e",
+      "bytes": 3816686,
+      "sha256": "1fcf6fe51f3348b2cddbe5925e1616117567c60f72638a85b28ac9b0b9692d6b",
       "assetCount": 29,
-      "fileCount": 43,
+      "fileCount": 45,
       "files": [
         {
           "file": "banner-hall-of-records.webp",
@@ -2928,6 +2928,15 @@
           "sha256": "4e9757c109c2b48b1869d9118a5743e8a1d4417a1e1d078acd2eb11fc6237025"
         },
         {
+          "file": "keyart-table-720x1280.webp",
+          "id": "keyart-table",
+          "variant": "phone-portrait",
+          "w": 720,
+          "h": 1280,
+          "bytes": 119372,
+          "sha256": "a138c38d89e4073e8a00983d0cd7604266b16dd6b7a41d7a06b87da38472242e"
+        },
+        {
           "file": "keyart-table.webp",
           "id": "keyart-table",
           "variant": "full",
@@ -2935,6 +2944,15 @@
           "h": 720,
           "bytes": 102122,
           "sha256": "df8cd7def732f4ef267ff26d4eb0bc1ecbff82f111eb2bd2a0a34ddb2d48d057"
+        },
+        {
+          "file": "keyart-tray-720x1280.webp",
+          "id": "keyart-tray",
+          "variant": "phone-portrait",
+          "w": 720,
+          "h": 1280,
+          "bytes": 83894,
+          "sha256": "bbf9dedd043b02edc90efe392737e4a3d89e27050deadc79d8e2e570ab14210e"
         },
         {
           "file": "keyart-tray.webp",
@@ -12618,13 +12636,26 @@
       "genre": null,
       "chapter": "covers",
       "file": "keyart-table.webp",
-      "renditions": [],
-      "renditionsNotShipped": [
+      "renditions": [
         {
           "variant": "phone-portrait",
           "size": "720x1280",
-          "reason": "two standing figures fill most of the frame width, so no 9:16 crop keeps both faces; a phone version needs a re-composed edit",
-          "fallback": "the 1280x720 landscape file with object-fit cover"
+          "chapter": "covers",
+          "file": "keyart-table-720x1280.webp",
+          "w": 720,
+          "h": 1280,
+          "bytes": 119372,
+          "sha256": "a138c38d89e4073e8a00983d0cd7604266b16dd6b7a41d7a06b87da38472242e",
+          "focus": {
+            "x": 0.5,
+            "y": 0.4
+          },
+          "safeBox": {
+            "x": 0.15,
+            "y": 0.15,
+            "w": 0.7,
+            "h": 0.6
+          }
         }
       ],
       "w": 1280,
@@ -12677,13 +12708,26 @@
       "genre": null,
       "chapter": "covers",
       "file": "keyart-tray.webp",
-      "renditions": [],
-      "renditionsNotShipped": [
+      "renditions": [
         {
           "variant": "phone-portrait",
           "size": "720x1280",
-          "reason": "two standing figures fill most of the frame width, so no 9:16 crop keeps both faces; a phone version needs a re-composed edit",
-          "fallback": "the 1280x720 landscape file with object-fit cover"
+          "chapter": "covers",
+          "file": "keyart-tray-720x1280.webp",
+          "w": 720,
+          "h": 1280,
+          "bytes": 83894,
+          "sha256": "bbf9dedd043b02edc90efe392737e4a3d89e27050deadc79d8e2e570ab14210e",
+          "focus": {
+            "x": 0.5,
+            "y": 0.4
+          },
+          "safeBox": {
+            "x": 0.15,
+            "y": 0.15,
+            "w": 0.7,
+            "h": 0.6
+          }
         }
       ],
       "w": 1280,
