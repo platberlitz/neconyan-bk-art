@@ -5,7 +5,7 @@
     "version": 1,
     "revision": 2
   },
-  "artVersion": "1.0.2",
+  "artVersion": "1.0.3",
   "counts": {
     "total": 268,
     "base": 216,
@@ -176,7 +176,7 @@
       "renditions": [],
       "anchor": true,
       "anchorFrom": "beau-reference",
-      "note": "Updated in 1.0.2 with a conversational gesturing pose so he feels lively on the table while keeping his face, hair, crooked bow tie and white right glove intact.",
+      "note": "Redrawn in 1.0.3 with mature adult butler proportions from a new anchor while keeping his conversational pose, face, swept-back hair, crooked bow tie and white right glove intact.",
       "core": {
         "size": "384x576"
       }
@@ -219,7 +219,8 @@
       "renditions": [],
       "core": {
         "size": "384x576"
-      }
+      },
+      "note": "Redrawn in 1.0.3 from the adult gm-beau-neutral anchor with consistent adult proportions, head-centre alignment and single white right glove."
     },
     {
       "id": "gm-beau-smug",
@@ -256,7 +257,8 @@
       "keyColour": "#FF00FF",
       "alt": "Beau, smug: a lopsided grin, one brow raised high, chin tipped up, arms folded.",
       "renditions": [],
-      "core": null
+      "core": null,
+      "note": "Redrawn in 1.0.3 from the adult gm-beau-neutral anchor with consistent adult proportions, head-centre alignment and single white right glove."
     },
     {
       "id": "gm-beau-flustered",
@@ -293,7 +295,8 @@
       "keyColour": "#FF00FF",
       "alt": "Beau, flustered: flushed cheeks, a sweat drop, an awkward wobbly grin, one hand rubbing the back of his neck.",
       "renditions": [],
-      "core": null
+      "core": null,
+      "note": "Redrawn in 1.0.3 from the adult gm-beau-neutral anchor with consistent adult proportions, head-centre alignment and single white right glove."
     },
     {
       "id": "gm-beau-worried",
@@ -333,7 +336,8 @@
       "renditions": [],
       "core": {
         "size": "384x576"
-      }
+      },
+      "note": "Redrawn in 1.0.3 from the adult gm-beau-neutral anchor with consistent adult proportions, head-centre alignment and single white right glove."
     },
     {
       "id": "gm-beau-shocked",
@@ -370,7 +374,8 @@
       "keyColour": "#FF00FF",
       "alt": "Beau, shocked: eyes wide, mouth open, hair forelock flying, hands thrown up.",
       "renditions": [],
-      "core": null
+      "core": null,
+      "note": "Redrawn in 1.0.3 from the adult gm-beau-neutral anchor with consistent adult proportions, head-centre alignment and single white right glove."
     },
     {
       "id": "gm-beau-wince",
@@ -407,7 +412,8 @@
       "keyColour": "#FF00FF",
       "alt": "Beau, wince: one eye squeezed shut, teeth clenched, shoulders hunched.",
       "renditions": [],
-      "core": null
+      "core": null,
+      "note": "Redrawn in 1.0.3 from the adult gm-beau-neutral anchor with consistent adult proportions, head-centre alignment and single white right glove."
     },
     {
       "id": "gm-beau-grim",
@@ -447,7 +453,8 @@
       "renditions": [],
       "core": {
         "size": "384x576"
-      }
+      },
+      "note": "Redrawn in 1.0.3 from the adult gm-beau-neutral anchor with consistent adult proportions, head-centre alignment and single white right glove."
     },
     {
       "id": "gm-beau-laughing",
@@ -484,7 +491,8 @@
       "keyColour": "#FF00FF",
       "alt": "Beau, laughing: head tipped back, eyes crinkled shut, a wide open laugh, one hand on his stomach.",
       "renditions": [],
-      "core": null
+      "core": null,
+      "note": "Redrawn in 1.0.3 from the adult gm-beau-neutral anchor with consistent adult proportions, head-centre alignment and single white right glove."
     },
     {
       "id": "gm-beau-thinking",
@@ -521,7 +529,8 @@
       "keyColour": "#FF00FF",
       "alt": "Beau, thinking: eyes up and to the side, his gloved right hand at his chin, lips pursed.",
       "renditions": [],
-      "core": null
+      "core": null,
+      "note": "Redrawn in 1.0.3 from the adult gm-beau-neutral anchor with consistent adult proportions, head-centre alignment and single white right glove."
     },
     {
       "id": "gm-beau-proud",
@@ -558,7 +567,8 @@
       "keyColour": "#FF00FF",
       "alt": "Beau, proud: chest puffed out, chin raised, one hand on his chest, a beaming smile.",
       "renditions": [],
-      "core": null
+      "core": null,
+      "note": "Redrawn in 1.0.3 from the adult gm-beau-neutral anchor with consistent adult proportions, head-centre alignment and single white right glove."
     },
     {
       "id": "gm-beau-mourning",
@@ -595,7 +605,8 @@
       "keyColour": "#FF00FF",
       "alt": "Beau, mourning: eyes lowered and glistening, mouth soft and sad, one hand over his heart.",
       "renditions": [],
-      "core": null
+      "core": null,
+      "note": "Redrawn in 1.0.3 from the adult gm-beau-neutral anchor with consistent adult proportions, head-centre alignment and single white right glove."
     },
     {
       "id": "gm-bella-neutral",
@@ -13848,7 +13859,8 @@
           "use": "medallion"
         }
       ],
-      "core": null
+      "core": null,
+      "note": "Redrawn in 1.0.3 from the adult gm-beau-neutral anchor with consistent adult proportions, head-centre alignment and single white right glove."
     },
     {
       "id": "gm-beau-combat-struck",
@@ -13891,7 +13903,8 @@
           "use": "medallion"
         }
       ],
-      "core": null
+      "core": null,
+      "note": "Redrawn in 1.0.3 from the adult gm-beau-neutral anchor with consistent adult proportions, head-centre alignment and single white right glove."
     },
     {
       "id": "gm-bella-combat-ready",
