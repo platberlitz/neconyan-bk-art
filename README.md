@@ -2,17 +2,17 @@
 
 Downloadable art for Boxes & Kitties, the tabletop mode in [Neconyan](https://github.com/platberlitz/Neconyan). I keep it out of the main repo so a fresh install stays small: Neconyan ships 19 core images and fetches the rest from here when you ask for them.
 
-Art version 1.0.1 has 268 assets. Every one was drawn to the same house style sheet (it's in `style/`), and I went through all 268 before tagging 1.0.0. 1.0.1 adds the two phone key-art pieces that 1.0.0 was missing; nothing else changed.
+Art version 1.0.2 has 268 assets. Every one was drawn to the same house style sheet (it's in `style/`), and I went through all 268 before tagging 1.0.0. 1.0.2 updates Beau's neutral standing sprite (`gm-beau-neutral`) to a warmer gesturing pose; the other 17 archives are unchanged from 1.0.1.
 
 ## What's in it
 
-The images live as zip archives on the [v1.0.1 release](https://github.com/platberlitz/neconyan-bk-art/releases/tag/v1.0.1), one per chapter. Git only holds the metadata, so cloning the repo won't drag 24 MB of WebPs along with it.
+The images live as zip archives on the [v1.0.2 release](https://github.com/platberlitz/neconyan-bk-art/releases/tag/v1.0.2), one per chapter. Git only holds the metadata, so cloning the repo won't drag 24 MB of WebPs along with it.
 
 | Chapter | Archive | Files |
 | --- | --- | --- |
-| GM expressions | `bk-art-gm-v1.0.1.zip` | 28 |
-| Covers and key art | `bk-art-covers-v1.0.1.zip` | 45 |
-| One per genre (16 of them) | `bk-art-genre-<id>-v1.0.1.zip` | 13 each |
+| GM expressions | `bk-art-gm-v1.0.2.zip` | 28 |
+| Covers and key art | `bk-art-covers-v1.0.2.zip` | 45 |
+| One per genre (16 of them) | `bk-art-genre-<id>-v1.0.2.zip` | 13 each |
 
 - **GM expressions**: 24 expressions and 4 combat poses for Beau and Bella at 512x768, including full-size versions of the 8 expressions Neconyan bundles at 384x576.
 - **Covers and key art**: 12 genre covers with 720x1280 phone versions, 12 pieces of emblem art (4 of them key art, all 4 with phone versions) and 8 ending plates.
@@ -34,11 +34,17 @@ Provenance is kept short on purpose: the model, the stage, a hash of the prompt 
 The installer in Neconyan is what I'm building next. It'll read `manifest.json`, download a chapter over HTTPS from this release, check the archive's size and sha256 before opening it, then check every file again on the way out, refusing any name the manifest doesn't list. Until then, or if you'd like to check a download by hand:
 
 ```bash
-gh release download v1.0.1 -R platberlitz/neconyan-bk-art
+gh release download v1.0.2 -R platberlitz/neconyan-bk-art
 sha256sum -c SHA256SUMS.txt
 ```
 
 The archives are built deterministically (sorted entries, stored rather than compressed, fixed timestamps), so rebuilding them from the same images gives the same checksums.
+
+## What changed in 1.0.2
+
+Beau's neutral sprite (`gm-beau-neutral`) now uses a livelier conversational pose - his gloved right hand is raised in an open gesture while his left hand rests on his hip, instead of standing stiffly with both arms down at his sides. Both the 512x768 sprite in `bk-art-gm-v1.0.2.zip` and the 384x576 core file metadata in `manifest.json` were updated to match.
+
+The other 17 archives hold the exact same images as 1.0.1, byte for byte; only the filenames changed for the new version. If you already have 1.0.1, the GM expressions archive is the only one you need to fetch again.
 
 ## What changed in 1.0.1
 

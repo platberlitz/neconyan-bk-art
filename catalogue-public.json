@@ -5,7 +5,7 @@
     "version": 1,
     "revision": 2
   },
-  "artVersion": "1.0.1",
+  "artVersion": "1.0.2",
   "counts": {
     "total": 268,
     "base": 216,
@@ -169,14 +169,14 @@
       "fit": "contain",
       "framingTargets": [],
       "stage": "edit",
-      "subject": "Beau, neutral: calm and attentive, a hopeful half smile, hands relaxed at his sides",
+      "subject": "Beau, neutral: calm and attentive, a hopeful half smile, his gloved right hand raised in an open conversational gesture and his left hand resting on his hip",
       "style": "anime",
       "keyColour": "#FF00FF",
-      "alt": "Beau, neutral: calm and attentive, a hopeful half smile, hands relaxed at his sides.",
+      "alt": "Beau, neutral: calm and attentive, a hopeful half smile, his gloved right hand raised in an open conversational gesture and his left hand resting on his hip.",
       "renditions": [],
       "anchor": true,
       "anchorFrom": "beau-reference",
-      "note": "Stage 2 edit straight from the original portrait (A5 fix): a Stage 1 picture lost the glove and the crooked bow tie.",
+      "note": "Updated in 1.0.2 with a conversational gesturing pose so he feels lively on the table while keeping his face, hair, crooked bow tie and white right glove intact.",
       "core": {
         "size": "384x576"
       }
