@@ -11,7 +11,7 @@ There are two releases, and git only holds the metadata, so cloning the repo won
 
 ## The version stays at 1.0.0
 
-I keep the art at 1.0.0. When I add or redraw something, the new files replace the ones on the art release instead of getting a new number. The catch is that an archive you downloaded a while ago can differ from the one up now under the same name, so go by the checksums, not the version.
+I keep the art at 1.0.0. When I add or redraw something, it goes onto the same art release instead of getting a new number. So the version won't tell you whether anything has changed since your last download; the manifest and the checksums will.
 
 ## Art
 
@@ -80,7 +80,7 @@ The title, author, source, licence and what I changed are listed for every track
 
 Neconyan carries its own copy of the manifest and doesn't trust whatever happens to be on the release. It checks a chapter's size and sha256 before opening the archive, then checks every file again on the way out, and refuses any name the manifest doesn't list. If one file is wrong, the chapter isn't installed.
 
-That also means a Neconyan from before I replaced an archive will refuse the new one. Update Neconyan first, then download the chapter again.
+That also means an older Neconyan won't take art I've added since it came out. Update Neconyan first, then download the chapter again.
 
 ## Downloading by hand
 
