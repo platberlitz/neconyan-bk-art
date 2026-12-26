@@ -1,67 +1,112 @@
-# Boxes & Kitties art pack
+# Boxes & Kitties art and audio packs
 
-Downloadable art for Boxes & Kitties, the tabletop mode in [Neconyan](https://github.com/platberlitz/Neconyan). I keep it out of the main repo so a fresh install stays small: Neconyan ships 19 core images and fetches the rest from here when you ask for them.
+Downloadable art, music and sound effects for Boxes & Kitties, the tabletop mode in [Neconyan](https://github.com/platberlitz/Neconyan). I keep them out of the main repo so a fresh install stays small: Neconyan ships 19 images and 32 audio files of its own, and fetches the rest from here when you ask for it.
 
-Art version 1.0.3 has 268 assets. Every one was drawn to the same house style sheet (it's in `style/`), and I went through all 268 before tagging 1.0.0. 1.0.3 redraws all 14 of Beau's standing sprites to proper adult proportions; Bella's 14 sprites and the other 17 archives are unchanged from 1.0.2.
+Boxes & Kitties is still on Neconyan's [`staging` branch](https://github.com/platberlitz/Neconyan/tree/staging), so you'll need that branch to use any of this.
 
-## What's in it
+There are two releases, and git only holds the metadata, so cloning the repo won't drag the images and music along with it:
 
-The images live as zip archives on the [v1.0.3 release](https://github.com/platberlitz/neconyan-bk-art/releases/tag/v1.0.3), one per chapter. Git only holds the metadata, so cloning the repo won't drag 24 MB of WebPs along with it.
+- [Art 1.0.0](https://github.com/platberlitz/neconyan-bk-art/releases/tag/art-v1.0.0) - 18 zip archives, 224.8 MB
+- [Audio 1.0.0](https://github.com/platberlitz/neconyan-bk-art/releases/tag/audio-v1.0.0) - 7 zip archives, 73.2 MB
 
-| Chapter | Archive | Files |
-| --- | --- | --- |
-| GM expressions | `bk-art-gm-v1.0.3.zip` | 28 |
-| Covers and key art | `bk-art-covers-v1.0.3.zip` | 45 |
-| One per genre (16 of them) | `bk-art-genre-<id>-v1.0.3.zip` | 13 each |
+## The version stays at 1.0.0
 
-- **GM expressions**: 24 expressions and 4 combat poses for Beau and Bella at 512x768, including full-size versions of the 8 expressions Neconyan bundles at 384x576.
-- **Covers and key art**: 12 genre covers with 720x1280 phone versions, 12 pieces of emblem art (4 of them key art, all 4 with phone versions) and 8 ending plates.
-- **Genre chapters**: backgrounds, archetype sprites, companion portraits and a boss for each genre. Eight of them also carry a 1280x720 copy of the genre's core background, which Neconyan bundles at 960x540, so installing the chapter sharpens it.
+I keep the art at 1.0.0. When I add or redraw something, the new files replace the ones on the art release instead of getting a new number. The catch is that an archive you downloaded a while ago can differ from the one up now under the same name, so go by the checksums, not the version.
 
-Each archive is flat: plain `name.webp` files, no folders, nothing outside what `manifest.json` lists for it.
+## Art
+
+The manifest lists 2,242 images. Three of those only ship inside Neconyan, and 16 of the others have a second, portrait version for phones, which makes 2,255 files across the 18 archives.
+
+| Chapter | Archive | Files | Size |
+| --- | --- | ---: | ---: |
+| GM expressions | `bk-art-gm-v1.0.0.zip` | 42 | 1.8 MB |
+| Covers and key art | `bk-art-covers-v1.0.0.zip` | 45 | 3.8 MB |
+| High fantasy | `bk-art-genre-high-fantasy-v1.0.0.zip` | 167 | 23.3 MB |
+| Dark fantasy | `bk-art-genre-dark-fantasy-v1.0.0.zip` | 167 | 19.0 MB |
+| Cosmic horror | `bk-art-genre-cosmic-horror-v1.0.0.zip` | 139 | 13.8 MB |
+| Gothic horror | `bk-art-genre-gothic-horror-v1.0.0.zip` | 167 | 17.5 MB |
+| Cyberpunk | `bk-art-genre-cyberpunk-v1.0.0.zip` | 167 | 14.9 MB |
+| Space opera | `bk-art-genre-space-opera-v1.0.0.zip` | 167 | 17.6 MB |
+| Post-apocalypse | `bk-art-genre-post-apocalypse-v1.0.0.zip` | 167 | 22.0 MB |
+| Noir detective | `bk-art-genre-noir-detective-v1.0.0.zip` | 55 | 3.2 MB |
+| Weird West | `bk-art-genre-weird-west-v1.0.0.zip` | 167 | 15.8 MB |
+| Pirate seas | `bk-art-genre-pirate-seas-v1.0.0.zip` | 167 | 18.1 MB |
+| Steampunk | `bk-art-genre-steampunk-v1.0.0.zip` | 55 | 3.5 MB |
+| Urban fantasy | `bk-art-genre-urban-fantasy-v1.0.0.zip` | 55 | 3.0 MB |
+| Wuxia | `bk-art-genre-wuxia-v1.0.0.zip` | 167 | 18.5 MB |
+| Survival wilderness | `bk-art-genre-survival-wilderness-v1.0.0.zip` | 55 | 3.4 MB |
+| Heist caper | `bk-art-genre-heist-caper-v1.0.0.zip` | 167 | 11.2 MB |
+| Cosy mystery | `bk-art-genre-cosy-mystery-v1.0.0.zip` | 139 | 14.5 MB |
+
+**GM expressions** has Beau, Bella and Mecha-Kris in their usual clothes, with 14 pictures each: 12 expressions and 2 combat poses.
+
+**Covers and key art** has 12 scenario covers and 4 pieces of key art, all with phone versions, plus 8 ending plates, an emblem, a banner and 3 pictures for empty screens.
+
+**Every genre chapter** has 6 backgrounds, 4 archetype sprites, 2 companion portraits and a boss. On top of those 13:
+
+- **Genre outfits**: Beau, Bella and Mecha-Kris dressed for the genre, with the same 14 pictures each. Cosy mystery only has Mecha-Kris's.
+- **Scenario characters**: the cast, allies and elite enemies of the 12 prebuilt scenarios, 94 characters in all. Each has 14 pictures too, so they can look worried, smug or freshly hit like the GMs do. There are 8 characters per scenario, except cosmic horror with 6. Noir detective, steampunk, urban fantasy and survival wilderness don't have a prebuilt scenario, which is why those four chapters are so much smaller.
+
+The 12 expressions are neutral, pleased, smug, flustered, worried, shocked, wince, grim, laughing, thinking, proud and mourning. The combat poses are ready and struck.
+
+Each archive is flat: plain `.webp` files, no folders. There's one size of each picture, apart from the phone versions, so there are no smaller copies for small screens.
+
+## Audio
+
+72 music tracks and 57 sound effects, all MP3.
+
+| Pack | Archive | Tracks | Size | Licence |
+| --- | --- | ---: | ---: | --- |
+| Extra sound effects | `bk-audio-sfx-extended-v1.0.0.zip` | 57 | 0.6 MB | CC0 1.0 |
+| Essential music | `bk-audio-music-essentials-v1.0.0.zip` | 12 | 12.1 MB | 8 CC BY 4.0, 4 CC0 1.0 |
+| Fantasy music | `bk-audio-music-fantasy-v1.0.0.zip` | 12 | 12.1 MB | CC BY 4.0 |
+| Horror music | `bk-audio-music-horror-v1.0.0.zip` | 12 | 12.1 MB | CC BY 4.0 |
+| Future music | `bk-audio-music-future-v1.0.0.zip` | 12 | 12.1 MB | CC BY 4.0 |
+| Intrigue music | `bk-audio-music-intrigue-v1.0.0.zip` | 12 | 12.1 MB | CC BY 4.0 |
+| Frontier music | `bk-audio-music-frontier-v1.0.0.zip` | 12 | 12.1 MB | CC BY 4.0 |
+
+I didn't make any of these recordings. The 68 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) tracks are by Kevin MacLeod ([incompetech.com](https://incompetech.com)), so credit him if you reuse them. The 4 [CC0](https://creativecommons.org/publicdomain/zero/1.0/) tracks are by Joth, CleytonKauffman, cynicmusic and pauliuw, and the sound effects are by [Kenney](https://kenney.nl), also CC0.
+
+The title, author, source, licence and what I changed are listed for every track in `audio-manifest-v1.json` on the release, and each zip has its own `CREDITS.json` and `LICENSE.txt`. `CREDITS-AUDIO.md` and `LICENSE-AUDIO.md` on the release only cover the 32 files that ship with Neconyan, not the packs.
 
 ## Files in this repo
 
-- `manifest.json` - the pack in one file: base URL, every archive with its size and sha256, every file inside it, the 19 core files, and all 268 assets with alt text, tags, focus point, safe box and provenance.
-- `SHA256SUMS.txt` - checksums for the 18 archives and `manifest.json`.
-- `catalogue-public.json` - the asset list as I planned it: ids, kinds, sizes, framing and alt text.
-- `style/house-style-sheet.md` and `.json` - the style rules every image was made to.
+- `manifest.json` - the same file as on the art release: every archive with its size and sha256, every file inside it, and alt text, tags, focus point and provenance for each image.
+- `SHA256SUMS.txt` - checksums for the 18 art archives and `manifest.json`, also the same as on the art release. The audio release has its own.
+- `catalogue-public.json` - my original plan for the first 268 images. It's still marked 1.0.3 and doesn't have Mecha-Kris, the genre outfits or the scenario characters. Use the manifest for what's really there.
+- `style/house-style-sheet.md` and `.json` - the style rules I wrote for those first 268 images, so they have the same gaps.
 
-Provenance is kept short on purpose: the model, the stage, a hash of the prompt and the sha256 of each reference image. The prompts and reference images themselves stay with me.
+## How Neconyan checks a download
 
-## How Neconyan uses it
+Neconyan carries its own copy of the manifest and doesn't trust whatever happens to be on the release. It checks a chapter's size and sha256 before opening the archive, then checks every file again on the way out, and refuses any name the manifest doesn't list. If one file is wrong, the chapter isn't installed.
 
-Neconyan reads `manifest.json`, downloads a chapter over HTTPS from this release, checks the archive's size and sha256 before opening it, then checks every file again on the way out, refusing any name the manifest doesn't list. If you'd like to check a download by hand:
+That also means a Neconyan from before I replaced an archive will refuse the new one. Update Neconyan first, then download the chapter again.
+
+## Downloading by hand
+
+You'll need the [GitHub CLI](https://cli.github.com). Keep the two releases in separate folders, because both have a `SHA256SUMS.txt`.
+
+All the art:
 
 ```bash
-gh release download v1.0.3 -R platberlitz/neconyan-bk-art
-sha256sum -c SHA256SUMS.txt
+gh release download art-v1.0.0 -R platberlitz/neconyan-bk-art -D bk-art
+(cd bk-art && sha256sum -c SHA256SUMS.txt)
 ```
 
-The archives are built deterministically (sorted entries, stored rather than compressed, fixed timestamps), so rebuilding them from the same images gives the same checksums.
+All the audio:
 
-## What changed in 1.0.3
+```bash
+gh release download audio-v1.0.0 -R platberlitz/neconyan-bk-art -D bk-audio
+(cd bk-audio && sha256sum -c SHA256SUMS.txt)
+```
 
-All 14 of Beau's standing sprites (`gm-beau-*`) have been redrawn from a new adult anchor so he reads as a tall, broad-shouldered adult butler rather than looking oddly boyish next to Bella. Every expression and both combat poses keep his face, swept-back hair, crooked bow tie and single white glove on his right hand (bare left hand), and his head centre stays locked across expression swaps. Both the 14 512x768 sprites in `bk-art-gm-v1.0.3.zip` and the 4 384x576 core file entries in `manifest.json` (`neutral`, `pleased`, `worried` and `grim`) were updated to match.
+Just one chapter:
 
-All 14 of Bella's sprites inside `bk-art-gm-v1.0.3.zip` and all 17 other chapter archives hold the exact same images as 1.0.2, byte for byte; only the filenames changed for the new version. If you already have 1.0.2, the GM expressions archive is the only one you need to fetch again.
-
-## What changed in 1.0.2
-
-Beau's neutral sprite (`gm-beau-neutral`) now uses a livelier conversational pose - his gloved right hand is raised in an open gesture while his left hand rests on his hip, instead of standing stiffly with both arms down at his sides. Both the 512x768 sprite in `bk-art-gm-v1.0.2.zip` and the 384x576 core file metadata in `manifest.json` were updated to match.
-
-The other 17 archives hold the exact same images as 1.0.1, byte for byte; only the filenames changed for the new version. If you already have 1.0.1, the GM expressions archive is the only one you need to fetch again.
-
-## What changed in 1.0.1
-
-`keyart-table` and `keyart-tray` now have 720x1280 phone versions in the covers archive. In 1.0.0 they had none: both show Beau and Bella side by side, and every 9:16 crop I tried cut through a face, so phones got the landscape art cropped to fit. This time I recomposed both as new portrait scenes instead of cropping, and checked that the focus point and safe box hold on three phone sizes.
-
-The other 17 archives hold exactly the same images as 1.0.0, byte for byte. Only the names changed to match the new version. If you already have 1.0.0, the covers archive is the only one worth downloading again.
-
-## Known gaps
-
-The smaller srcset sizes in the plan (960 wide backgrounds, 384 wide sprites, 256 wide medallions) aren't in the archives. I left them out to keep the download small, and a browser can scale the full-size images down on its own.
+```bash
+gh release download art-v1.0.0 -R platberlitz/neconyan-bk-art -D bk-art-gm -p SHA256SUMS.txt -p bk-art-gm-v1.0.0.zip
+(cd bk-art-gm && sha256sum -c --ignore-missing SHA256SUMS.txt)
+```
 
 ## Licence
 
-AGPL-3.0, the same as Neconyan. See `LICENSE`.
+The art and everything in git is AGPL-3.0, the same as Neconyan. See [`LICENSE`](LICENSE). The audio keeps the licences listed above.
