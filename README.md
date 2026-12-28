@@ -6,7 +6,7 @@ Boxes & Kitties is still on Neconyan's [`staging` branch](https://github.com/pla
 
 There are two releases, and git only holds the metadata, so cloning the repo won't drag the images and music along with it:
 
-- [Art 1.0.0](https://github.com/platberlitz/neconyan-bk-art/releases/tag/art-v1.0.0) - 18 zip archives, 224.8 MB
+- [Art 1.0.0](https://github.com/platberlitz/neconyan-bk-art/releases/tag/art-v1.0.0) - 34 zip archives, 296.5 MB
 - [Audio 1.0.0](https://github.com/platberlitz/neconyan-bk-art/releases/tag/audio-v1.0.0) - 7 zip archives, 73.2 MB
 
 ## The version stays at 1.0.0
@@ -15,12 +15,13 @@ I keep the art at 1.0.0. When I add or redraw something, it goes onto the same a
 
 ## Art
 
-The manifest lists 2,242 images. Three of those only ship inside Neconyan, and 16 of the others have a second, portrait version for phones, which makes 2,255 files across the 18 archives.
+The manifest lists 2,629 images. Three of those only ship inside Neconyan, and 259 of the others have a second, upright version for phones, which makes 2,885 files across the 34 archives.
 
 | Chapter | Archive | Files | Size |
 | --- | --- | ---: | ---: |
 | GM expressions | `bk-art-gm-v1.0.0.zip` | 42 | 1.8 MB |
 | Covers and key art | `bk-art-covers-v1.0.0.zip` | 45 | 3.8 MB |
+| Story covers | `bk-art-covers-stories-v1.0.0.zip` | 4 | 0.5 MB |
 | High fantasy | `bk-art-genre-high-fantasy-v1.0.0.zip` | 167 | 23.3 MB |
 | Dark fantasy | `bk-art-genre-dark-fantasy-v1.0.0.zip` | 167 | 19.0 MB |
 | Cosmic horror | `bk-art-genre-cosmic-horror-v1.0.0.zip` | 139 | 13.8 MB |
@@ -37,15 +38,40 @@ The manifest lists 2,242 images. Three of those only ship inside Neconyan, and 1
 | Survival wilderness | `bk-art-genre-survival-wilderness-v1.0.0.zip` | 55 | 3.4 MB |
 | Heist caper | `bk-art-genre-heist-caper-v1.0.0.zip` | 167 | 11.2 MB |
 | Cosy mystery | `bk-art-genre-cosy-mystery-v1.0.0.zip` | 139 | 14.5 MB |
+| Romance | `bk-art-genre-romance-v1.0.0.zip` | 12 | 1.3 MB |
+| Crown of Thistles | `bk-art-story-crown-of-thistles-v1.0.0.zip` | 30 | 4.8 MB |
+| The Lantern Below | `bk-art-story-the-lantern-below-v1.0.0.zip` | 28 | 3.2 MB |
+| The Ninth Bell | `bk-art-story-the-ninth-bell-v1.0.0.zip` | 28 | 2.2 MB |
+| Neon Wake | `bk-art-story-neon-wake-v1.0.0.zip` | 30 | 3.3 MB |
+| Last Train to Perdition | `bk-art-story-last-train-to-perdition-v1.0.0.zip` | 28 | 2.6 MB |
+| The Glass Vault | `bk-art-story-the-glass-vault-v1.0.0.zip` | 28 | 2.8 MB |
+| Salt and Thunder | `bk-art-story-salt-and-thunder-v1.0.0.zip` | 28 | 3.6 MB |
+| Ashfall Road | `bk-art-story-ashfall-road-v1.0.0.zip` | 28 | 3.7 MB |
+| Murder at Wren Cottage | `bk-art-story-murder-at-wren-cottage-v1.0.0.zip` | 28 | 4.7 MB |
+| The Quiet Between Stars | `bk-art-story-the-quiet-between-stars-v1.0.0.zip` | 28 | 3.0 MB |
+| Blackwater Manor | `bk-art-story-blackwater-manor-v1.0.0.zip` | 30 | 2.7 MB |
+| The Jade Stair | `bk-art-story-the-jade-stair-v1.0.0.zip` | 28 | 4.2 MB |
+| Kneading You (kamige) | `bk-art-story-kneading-you-v1.0.0.zip` | 144 | 17.0 MB |
+| Twelve for Supper (kamige) | `bk-art-story-twelve-for-supper-v1.0.0.zip` | 128 | 11.9 MB |
 
 **GM expressions** has Beau, Bella and Mecha-Kris in their usual clothes, with 14 pictures each: 12 expressions and 2 combat poses.
 
 **Covers and key art** has 12 scenario covers and 4 pieces of key art, all with phone versions, plus 8 ending plates, an emblem, a banner and 3 pictures for empty screens.
 
-**Every genre chapter** has 6 backgrounds, 4 archetype sprites, 2 companion portraits and a boss. On top of those 13:
+**Story covers** has the covers of the two kamige, both with phone versions.
+
+**Every genre chapter except Romance** has 6 backgrounds, 4 archetype sprites, 2 companion portraits and a boss. On top of those 13:
 
 - **Genre outfits**: Beau, Bella and Mecha-Kris dressed for the genre, with the same 14 pictures each. Cosy mystery only has Mecha-Kris's.
 - **Scenario characters**: the cast, allies and elite enemies of the 12 prebuilt scenarios, 94 characters in all. Each has 14 pictures too, so they can look worried, smug or freshly hit like the GMs do. There are 8 characters per scenario, except cosmic horror with 6. Noir detective, steampunk, urban fantasy and survival wilderness don't have a prebuilt scenario, which is why those four chapters are so much smaller.
+
+**Romance** only has 6 backgrounds, each with a phone version. It's there for Kneading You, and the people in that story are in its own archive.
+
+**Story archives** are the last 14 in the table: one for each of the 12 prebuilt scenarios, and one for each of the two kamige, which are visual novels you play. They have backgrounds for the places in that story and pictures of its big moments, all in a wide and an upright version.
+
+The two kamige archives also have their characters, 6 in each. Each has the same 12 expressions as the scenario characters, but no combat poses.
+
+Neconyan only shows you a story moment once your save has reached it. If you open one of these archives by hand, you'll spoil the story for yourself.
 
 The 12 expressions are neutral, pleased, smug, flustered, worried, shocked, wince, grim, laughing, thinking, proud and mourning. The combat poses are ready and struck.
 
@@ -71,9 +97,9 @@ The title, author, source, licence and what I changed are listed for every track
 
 ## Files in this repo
 
-- `manifest.json` - the same file as on the art release: every archive with its size and sha256, every file inside it, and alt text, tags, focus point and provenance for each image.
-- `SHA256SUMS.txt` - checksums for the 18 art archives and `manifest.json`, also the same as on the art release. The audio release has its own.
-- `catalogue-public.json` - my original plan for the first 268 images. It's still marked 1.0.3 and doesn't have Mecha-Kris, the genre outfits or the scenario characters. Use the manifest for what's really there.
+- `manifest.json` - the same file as on the art release: every archive with its size and sha256, every file inside it, and alt text and a focus point for each image. The first 2,242 images have tags and provenance too. The 387 I added later don't have provenance, and the alt text for the story pictures is only 'Story picture' for now.
+- `SHA256SUMS.txt` - checksums for the 34 art archives and `manifest.json`, also the same as on the art release. The audio release has its own.
+- `catalogue-public.json` - my original plan for the first 268 images. It's still marked 1.0.3 and doesn't have Mecha-Kris, the genre outfits, the scenario characters, Romance or the story pictures. Use the manifest for what's really there.
 - `style/house-style-sheet.md` and `.json` - the style rules I wrote for those first 268 images, so they have the same gaps.
 
 ## How Neconyan checks a download
