@@ -2,11 +2,11 @@
 
 Downloadable art, music and sound effects for Boxes & Kitties, the tabletop mode in [Neconyan](https://github.com/platberlitz/Neconyan). I keep them out of the main repo so a fresh install stays small: Neconyan ships 19 images and 32 audio files of its own, and fetches the rest from here when you ask for it.
 
-Boxes & Kitties is still on Neconyan's [`staging` branch](https://github.com/platberlitz/Neconyan/tree/staging), so you'll need that branch to use any of this.
+Boxes & Kitties is on Neconyan's [`staging` branch](https://github.com/platberlitz/Neconyan/tree/staging). I've put up the art for The Pale-Blue Envelope, Noon at Midnight, Doors at Six and The Parcel for Nobody, but you'll need a version of Neconyan that includes those stories to play them.
 
 There are two releases, and git only holds the metadata, so cloning the repo won't drag the images and music along with it:
 
-- [Art 1.0.0](https://github.com/platberlitz/neconyan-bk-art/releases/tag/art-v1.0.0) - 34 zip archives, 296.5 MB
+- [Art 1.0.0](https://github.com/platberlitz/neconyan-bk-art/releases/tag/art-v1.0.0) - 39 zip archives, 383.1 MB
 - [Audio 1.0.0](https://github.com/platberlitz/neconyan-bk-art/releases/tag/audio-v1.0.0) - 7 zip archives, 73.2 MB
 
 ## The version stays at 1.0.0
@@ -15,7 +15,7 @@ I keep the art at 1.0.0. When I add or redraw something, it goes onto the same a
 
 ## Art
 
-The manifest lists 2,629 images. Three of those only ship inside Neconyan, and 259 of the others have a second, upright version for phones, which makes 2,885 files across the 34 archives.
+The manifest lists 3,132 images. Three only ship inside Neconyan, and 400 of the others have a second, upright version for phones. That makes 3,529 WebP files across the 39 archives.
 
 | Chapter | Archive | Files | Size |
 | --- | --- | ---: | ---: |
@@ -53,12 +53,17 @@ The manifest lists 2,629 images. Three of those only ship inside Neconyan, and 2
 | The Jade Stair | `bk-art-story-the-jade-stair-v1.0.0.zip` | 28 | 4.2 MB |
 | Kneading You (kamige) | `bk-art-story-kneading-you-v1.0.0.zip` | 144 | 17.0 MB |
 | Twelve for Supper (kamige) | `bk-art-story-twelve-for-supper-v1.0.0.zip` | 128 | 11.9 MB |
+| The Pale-Blue Envelope | `bk-art-story-the-pale-blue-envelope-v1.0.0.zip` | 128 | 15.0 MB |
+| Noon at Midnight | `bk-art-story-noon-at-midnight-v1.0.0.zip` | 154 | 23.5 MB |
+| Doors at Six | `bk-art-story-doors-at-six-v1.0.0.zip` | 90 | 12.3 MB |
+| The Parcel for Nobody | `bk-art-story-the-parcel-for-nobody-v1.0.0.zip` | 164 | 26.8 MB |
+| Workroom people | `bk-art-people-workroom-v1.0.0.zip` | 108 | 9.1 MB |
 
 **GM expressions** has Beau, Bella and Mecha-Kris in their usual clothes, with 14 pictures each: 12 expressions and 2 combat poses.
 
 **Covers and key art** has 12 scenario covers and 4 pieces of key art, all with phone versions, plus 8 ending plates, an emblem, a banner and 3 pictures for empty screens.
 
-**Story covers** has the covers of the two kamige, both with phone versions.
+**Story covers** holds the covers for Kneading You and Twelve for Supper, both with phone versions. I put the four newer covers, with their phone versions, in their own story archives.
 
 **Every genre chapter except Romance** has 6 backgrounds, 4 archetype sprites, 2 companion portraits and a boss. On top of those 13:
 
@@ -67,15 +72,17 @@ The manifest lists 2,629 images. Three of those only ship inside Neconyan, and 2
 
 **Romance** only has 6 backgrounds, each with a phone version. It's there for Kneading You, and the people in that story are in its own archive.
 
-**Story archives** are the last 14 in the table: one for each of the 12 prebuilt scenarios, and one for each of the two kamige, which are visual novels you play. They have backgrounds for the places in that story and pictures of its big moments, all in a wide and an upright version.
+**Story archives** cover 12 prebuilt scenarios and six kamige (playable visual novels). They have backgrounds and pictures of story moments, with a wide and an upright version of each.
 
-The two kamige archives also have their characters, 6 in each. Each has the same 12 expressions as the scenario characters, but no combat poses.
+All six kamige archives include character sprites with 12 expressions each: six characters each in Kneading You, Twelve for Supper and Noon at Midnight, seven in The Pale-Blue Envelope, four in Doors at Six and three in The Parcel for Nobody. The Pale-Blue Envelope is the only kamige archive with combat poses: two for each of its seven characters.
+
+**Workroom people** gives Miso, Taro and Nori 12 expressions each in male, female and gender-neutral versions. Their sprites are in this separate archive for Doors at Six and The Parcel for Nobody to share.
 
 Neconyan only shows you a story moment once your save has reached it. If you open one of these archives by hand, you'll spoil the story for yourself.
 
 The 12 expressions are neutral, pleased, smug, flustered, worried, shocked, wince, grim, laughing, thinking, proud and mourning. The combat poses are ready and struck.
 
-Each archive is flat: plain `.webp` files, no folders. There's one size of each picture, apart from the phone versions, so there are no smaller copies for small screens.
+Each archive is flat: plain `.webp` files, no folders. Where there are two versions of a picture in an archive, the second is the upright one for phones.
 
 ## Audio
 
@@ -97,9 +104,9 @@ The title, author, source, licence and what I changed are listed for every track
 
 ## Files in this repo
 
-- `manifest.json` - the same file as on the art release: every archive with its size and sha256, every file inside it, and alt text and a focus point for each image. The first 2,242 images have tags and provenance too. The 387 I added later don't have provenance, and the alt text for the story pictures is only 'Story picture' for now.
-- `SHA256SUMS.txt` - checksums for the 34 art archives and `manifest.json`, also the same as on the art release. The audio release has its own.
-- `catalogue-public.json` - my original plan for the first 268 images. It's still marked 1.0.3 and doesn't have Mecha-Kris, the genre outfits, the scenario characters, Romance or the story pictures. Use the manifest for what's really there.
+- `manifest.json` - the same file as on the art release: every archive with its size and sha256, every file inside it, and alt text and a focus point for each image. The first 2,242 images have tags and provenance too. The 890 I added later don't have provenance. Of those, 512 have tags, and the 378 story backgrounds, moments and kamige covers just say 'Story picture' for alt text.
+- `SHA256SUMS.txt` - checksums for the 39 art archives and `manifest.json`, also the same as on the art release. The audio release has its own.
+- `catalogue-public.json` - my original plan for the first 268 images. It predates Mecha-Kris, the genre outfits, the scenario characters, Romance and the story pictures. Use the manifest for what's really there.
 - `style/house-style-sheet.md` and `.json` - the style rules I wrote for those first 268 images, so they have the same gaps.
 
 ## How Neconyan checks a download
