@@ -54,27 +54,27 @@ The manifest lists 3,132 images. Three only ship inside Neconyan, and 400 of the
 | Kneading You (kamige) | `bk-art-story-kneading-you-v1.0.0.zip` | 144 | 17.0 MB |
 | Twelve for Supper (kamige) | `bk-art-story-twelve-for-supper-v1.0.0.zip` | 128 | 11.9 MB |
 | The Pale-Blue Envelope | `bk-art-story-the-pale-blue-envelope-v1.0.0.zip` | 128 | 15.0 MB |
-| Noon at Midnight | `bk-art-story-noon-at-midnight-v1.0.0.zip` | 154 | 23.5 MB |
+| Noon at Midnight (kamige) | `bk-art-story-noon-at-midnight-v1.0.0.zip` | 154 | 23.5 MB |
 | Doors at Six | `bk-art-story-doors-at-six-v1.0.0.zip` | 90 | 12.3 MB |
-| The Parcel for Nobody | `bk-art-story-the-parcel-for-nobody-v1.0.0.zip` | 164 | 26.8 MB |
+| The Parcel for Nobody (kamige) | `bk-art-story-the-parcel-for-nobody-v1.0.0.zip` | 164 | 26.8 MB |
 | Workroom people | `bk-art-people-workroom-v1.0.0.zip` | 108 | 9.1 MB |
 
 **GM expressions** has Beau, Bella and Mecha-Kris in their usual clothes, with 14 pictures each: 12 expressions and 2 combat poses.
 
-**Covers and key art** has 12 scenario covers and 4 pieces of key art, all with phone versions, plus 8 ending plates, an emblem, a banner and 3 pictures for empty screens.
+**Covers and key art** has covers for the 12 earlier prebuilt scenarios and 4 pieces of key art, all with phone versions, plus 8 ending plates, an emblem, a banner and 3 pictures for empty screens.
 
 **Story covers** holds the covers for Kneading You and Twelve for Supper, both with phone versions. I put the four newer covers, with their phone versions, in their own story archives.
 
 **Every genre chapter except Romance** has 6 backgrounds, 4 archetype sprites, 2 companion portraits and a boss. On top of those 13:
 
 - **Genre outfits**: Beau, Bella and Mecha-Kris dressed for the genre, with the same 14 pictures each. Cosy mystery only has Mecha-Kris's.
-- **Scenario characters**: the cast, allies and elite enemies of the 12 prebuilt scenarios, 94 characters in all. Each has 14 pictures too, so they can look worried, smug or freshly hit like the GMs do. There are 8 characters per scenario, except cosmic horror with 6. Noir detective, steampunk, urban fantasy and survival wilderness don't have a prebuilt scenario, which is why those four chapters are so much smaller.
+- **Scenario characters**: the cast, allies and elite enemies of the 12 earlier prebuilt scenarios, 94 characters in all. Each has 14 pictures too, so they can look worried, smug or freshly hit like the GMs do. There are 8 characters per scenario in those sets, except cosmic horror with 6. The noir detective, steampunk, urban fantasy and survival wilderness chapters don't include any of those character sets, which is why they're so much smaller.
 
 **Romance** only has 6 backgrounds, each with a phone version. It's there for Kneading You, and the people in that story are in its own archive.
 
-**Story archives** cover 12 prebuilt scenarios and six kamige (playable visual novels). They have backgrounds and pictures of story moments, with a wide and an upright version of each.
+**Story archives** cover 14 prebuilt scenarios and four kamige (playable visual novels). They have backgrounds and pictures of story moments, with a wide and an upright version of each.
 
-All six kamige archives include character sprites with 12 expressions each: six characters each in Kneading You, Twelve for Supper and Noon at Midnight, seven in The Pale-Blue Envelope, four in Doors at Six and three in The Parcel for Nobody. The Pale-Blue Envelope is the only kamige archive with combat poses: two for each of its seven characters.
+I've included character sprites with 12 expressions each in all four kamige archives: six characters each in Kneading You, Twelve for Supper and Noon at Midnight, and three in The Parcel for Nobody. The two new campaign archives have the same 12 expressions: seven characters in The Pale-Blue Envelope and four in Doors at Six. The Pale-Blue Envelope also has two combat poses for each of its seven characters.
 
 **Workroom people** gives Miso, Taro and Nori 12 expressions each in male, female and gender-neutral versions. Their sprites are in this separate archive for Doors at Six and The Parcel for Nobody to share.
 
@@ -104,7 +104,7 @@ The title, author, source, licence and what I changed are listed for every track
 
 ## Files in this repo
 
-- `manifest.json` - the same file as on the art release: every archive with its size and sha256, every file inside it, and alt text and a focus point for each image. The first 2,242 images have tags and provenance too. The 890 I added later don't have provenance. Of those, 512 have tags, and the 378 story backgrounds, moments and kamige covers just say 'Story picture' for alt text.
+- `manifest.json` - the same file as on the art release: every archive with its size and sha256, every file inside it, and alt text and a focus point for each image. The first 2,242 images have tags and provenance too. The 890 I added later don't have provenance. Of those, 512 have tags, and the 378 story backgrounds, moments and covers just say 'Story picture' for alt text.
 - `SHA256SUMS.txt` - checksums for the 39 art archives and `manifest.json`, also the same as on the art release. The audio release has its own.
 - `catalogue-public.json` - my original plan for the first 268 images. It predates Mecha-Kris, the genre outfits, the scenario characters, Romance and the story pictures. Use the manifest for what's really there.
 - `style/house-style-sheet.md` and `.json` - the style rules I wrote for those first 268 images, so they have the same gaps.
