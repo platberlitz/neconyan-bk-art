@@ -32,4 +32,9 @@ a99b59d5e38ec170ab59f3c629978243746da2c6c9ab5dbff0560b7ad35e9092  bk-art-story-n
 65f2f00f063a179c35d05d033ecc493cb65ef632f36bdb50d132cc3ead65e68a  bk-art-story-the-ninth-bell-v1.0.0.zip
 45ad242f1defd665be306a8c5de03c58cee087ff32467f41d384cc68b35fdfd0  bk-art-story-the-quiet-between-stars-v1.0.0.zip
 d3afdaae87e330eb9ebe2c8a73919bb1ace90ef04616f2c5818063195ae9f90f  bk-art-story-twelve-for-supper-v1.0.0.zip
-068c0477c3d8aa084526e27dc568707c7b084706bd722c412b562f1587dc2d26  manifest.json
+9dd4c33c248d821d5c8e1f90b6501db95c564d2c15f8909fd16d701bc017d6cb  bk-art-story-the-pale-blue-envelope-v1.0.0.zip
+21775887ce56da0d0134b7601015c311e81a4e442d69ac797e4febaf0a8923ec  bk-art-story-noon-at-midnight-v1.0.0.zip
+e67a82fec286013249de31bab87a0cd37510967d3b4839041f7f7dea4b13bf82  bk-art-story-doors-at-six-v1.0.0.zip
+1a615a05a2a47419477e89f5461673bdff541de5545effcb5f8e65bb9cb3a8ce  bk-art-story-the-parcel-for-nobody-v1.0.0.zip
+47c7f52fcb564c0b3eecdcfc0998534da5b45f90c041417efcbe11243d36b0d2  bk-art-people-workroom-v1.0.0.zip
+4eed6e8b459c221efda435c674cc967aa1d168496fa105dc7b7faaf5b10b6e83  manifest.json
